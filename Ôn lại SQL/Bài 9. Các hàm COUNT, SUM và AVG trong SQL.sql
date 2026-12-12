@@ -1,0 +1,5 @@
+-- Bài 9. Các hàm COUNT, SUM và AVG trong SQL
+-- Lý Thuyết:
+-- COUNT, SUM, AVG
+-- Đếm số lượng, Tính tổng, Trung bình
+-- 
